@@ -12,3 +12,4 @@ logs/
 .user.yml
 !lab_medallion/seeds/*.csv
 polaris/deployment/charts/
+trino/deployment/charts/
